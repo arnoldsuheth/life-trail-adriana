@@ -12,7 +12,7 @@ Rotina, tarefas e foco; hábitos e treinos; finanças pessoais; diário da gerê
 O `index.html` é independente, protegido e contém as imagens necessárias incorporadas. Publicação pelo GitHub Pages.
 
 ## Dados de uso
-Esta versão salva os dados no navegador. Não há sincronização automática entre aparelhos nem login. Exporte a cópia completa em Configurações e restaure no outro aparelho. O histórico real da equipe é distribuído por arquivo privado e importado em Trabalho > Gestão dia a dia > Importar histórico. Não publique arquivos com vendas, nomes da equipe ou backups operacionais neste repositório.
+Os dados ficam no navegador. Desde 28/12/2026 há a "Cópia na nuvem" (Configurações), fechada com a senha da usuária; cada aparelho guarda a própria cópia. Exporte a cópia completa em Configurações e restaure no outro aparelho. O histórico real da equipe é distribuído por arquivo privado e importado em Trabalho > Gestão dia a dia > Importar histórico. Não publique arquivos com vendas, nomes da equipe ou backups operacionais neste repositório.
 
 O saldo inicial cobre um período acumulado. Os lançamentos posteriores devem conter apenas o movimento de cada dia. Não são inventados valores diários para o período anterior.
 
